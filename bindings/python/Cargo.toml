@@ -30,3 +30,12 @@ objc2-metal = { version = "0.3", features = [
   "MTLBuffer",
   "MTLResource",
 ] }
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+cc = { git = "https://github.com/qnx-ports/cc-rs", branch = "qnx-1.2.62" }
+target-lexicon = { git = "https://github.com/qnx-ports/target-lexicon", branch = "qnx-0.13.5" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs", branch = "qnx-0.4.3" }
+errno = { git = "https://github.com/qnx-ports/rust-errno", branch = "qnx-0.3.13" }
+memmap2 = { git = "https://github.com/qnx-ports/memmap2-rs", branch = "qnx-v0.9.12" }
+rustix = { git = "https://github.com/qnx-ports/rustix", branch = "qnx-1.1.5" }

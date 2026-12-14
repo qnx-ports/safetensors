@@ -47,3 +47,10 @@ alloc = []
 [[bench]]
 name = "benchmark"
 harness = false
+
+[patch.crates-io]
+libc = { git = "https://github.com/qnx-ports/libc-rs", branch = "qnx-0.2.190" }
+memmap2 = { git = "https://github.com/qnx-ports/memmap2-rs.git", branch = "qnx-v0.9.12" }
+errno = { git = "https://github.com/qnx-ports/rust-errno.git", branch = "qnx-0.3.13" }
+getrandom = { git = "https://github.com/qnx-ports/getrandom-rs.git", branch = "qnx-0.4.3" }
+rustix = { git = "https://github.com/qnx-ports/rustix.git", branch = "qnx-1.1.5" }
